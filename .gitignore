@@ -1,0 +1,31 @@
+# --- CCS C Compiler temporary files ---
+*.err
+*.esym
+*.cod
+*.lst
+*.sym
+*.tre
+*.pjt
+*.bak
+*.sta
+*.mcs
+*.log
+
+# --- MPLAB X IDE files ---
+build/
+dist/
+nbproject/private/
+disassembly/
+.generated_files/
+Makefile
+*.o
+*.d
+
+# --- Output files (Keep hex if you want to share firmware) ---
+# Если хотите делиться готовой прошивкой, закомментируйте строку ниже
+*.hex
+*.cof
+
+# --- OS generated files ---
+.DS_Store
+Thumbs.db
