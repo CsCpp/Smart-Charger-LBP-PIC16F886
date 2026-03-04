@@ -137,3 +137,4 @@ Thermal Control: Плавное управление вентилятором о
 
 
 
+# Smart-Charger-LBP-PIC16F886
